@@ -2,6 +2,9 @@
 venv/
 .env/
 
+# Python-specific ignores
+__pycache__/
+
 # IDE/Editor specific
 .vscode/
 .idea/
